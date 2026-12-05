@@ -1,0 +1,13 @@
+out/
+bin/
+*.class
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/private/
+
+# dados gerados ao executar o sistema
+dados/
