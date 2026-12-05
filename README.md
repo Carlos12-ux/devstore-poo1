@@ -1,8 +1,8 @@
 # DevStore — Sistema de Gestão de Estoque e Vendas
 
-Projeto integrador da disciplina **Programação Orientada a Objetos I** (N2).
+Projeto integrador da disciplina Programação Orientada a Objetos (N2).
 
-- **Aluno(a): Carlos Fernando De Almeida silva
+Aluno(a): Carlos Fernando De Almeida silva
 
 Se os acentos aparecerem estranhos no terminal do Windows, rode `chcp 65001` antes.
 
